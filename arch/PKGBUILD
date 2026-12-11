@@ -4,9 +4,9 @@
 # Version and checksums are updated by scripts/update.sh.
 
 pkgname=claude-desktop
-pkgver=18.57950.2
+pkgver=19.9903.1
 # Upstream (Debian) version as written in the .deb file name.
-_debver=18.57950.2
+_debver=19.9903.1
 pkgrel=1
 pkgdesc="Claude Desktop: Chat, Cowork and Claude Code (official Anthropic app, repackaged from the .deb)"
 arch=('x86_64' 'aarch64')
@@ -31,8 +31,8 @@ source_x86_64=("${pkgname}_${_debver}_amd64.deb::${_repo}/${pkgname}_${_debver}_
 source_aarch64=("${pkgname}_${_debver}_arm64.deb::${_repo}/${pkgname}_${_debver}_arm64.deb")
 noextract=("${source_x86_64[0]%%::*}" "${source_aarch64[0]%%::*}")
 sha256sums=('792b4da22aeb0fb2d2fe56bc3ebcb18ddd43fd54f625781d792c5ef8a9981d38' '775f9775f679ea4383969154b9d6642fc7aa2a591efc6c34371764740dd999ea')
-sha256sums_x86_64=('de426079f44620487d159b368d3129ebd6bd88d9756ef9dceb4104896dbbb8f4')
-sha256sums_aarch64=('31e3682f1c9a5ec2eb8f299c0ea2c36787c7522f10679a0d7f8e354abb4e215f')
+sha256sums_x86_64=('8b615bee7356063648abccaf8e8213bfd0bea095f57fb25415d0ab207a333ae3')
+sha256sums_aarch64=('7bf6ae490c122f41d1ee5a7af7d4c035e87c44eebe346baab8e19bc2153194c0')
 
 prepare() {
   local deb
